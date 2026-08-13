@@ -1,0 +1,66 @@
+        *{
+            margin: 0;
+            padding: 0;
+        }
+
+        .btnnav{
+                border-radius: 10%;
+                margin-left: 10px;
+                height: 30px;
+                width: 130px;
+                color:rgb(132, 2, 255);
+        }
+
+        .btnnav:hover{
+            background-color:rgb(127, 229, 255);
+            color:rgb(204, 0, 255);
+        }
+
+        .btnfooter{
+            margin-left: 10px;
+            height: 50px;
+            width: 150px;
+            background-color: white;
+            color: rgb(132, 2, 255);
+            border: 0px solid red;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+            gap: 10px;
+        }
+
+        .btnfooter:hover{
+            background-color: rgb(127, 229, 255);
+            color: rgb(204, 0, 255);
+        }
+
+        a{
+            text-decoration: none;
+        }
+
+        .card{
+            border: 1px rgb(156, 34, 255) solid; 
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* o @media() serve para alterar as propiedades das tags com base no tamanho do dispositivo
+        para garantir a responsividade do site, temos que verificar como fica a estilização
+        em vários tamanhos de telas diferentes, pode ser que no computador fique ok, porém quando acesso
+        pelo celular o site quebre. Nesse caso será necessário aplicar ajustes no tamanho da tela com
+        o @media()
+        
+        * Usamos o !important para forçar a estilização em uma tag, como a tag pode ter id e várias classes
+        o html e css precisam saber qual estilo aplicar, forçamos isso usando o !important no final do atributo
+        
+        */
+        @media(max-width: 750px){
+            button{
+                width: 50px !important;
+                height: 30px !important;
+            }
+        }
